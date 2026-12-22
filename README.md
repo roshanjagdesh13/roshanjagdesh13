@@ -4,7 +4,7 @@ I’m a computer science student at FAST-NUCES Peshawar, Pakistan. I build full-
 
 **Open to internships, remote software development roles, and meaningful project collaborations.**
 
-[Portfolio](https://roshanjagdesh13.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/roshan-jagdesh/) · [Email](mailto:roshanjagdesh13@gmail.com)
+[Portfolio](https://roshanjagdesh.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/roshan-jagdesh/) · [Email](mailto:roshanjagdesh13@gmail.com)
 
 ## Featured projects
 
