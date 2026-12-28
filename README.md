@@ -5,7 +5,9 @@ Computer Science undergraduate at FAST-NUCES Peshawar, Pakistan
 
 I build real-time applications, tools for learning to code, and machine learning systems. I’m open to **remote software engineering roles and internships**.
 
-[Portfolio](https://roshanjagdesh.vercel.app/) · [View CV (PDF)](https://roshanjagdesh.vercel.app/Roshan_Jagdesh_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/roshan-jagdesh/) · [Email](mailto:roshanjagdesh13@gmail.com)
+[Portfolio & profiles](https://roshanjagdesh13.github.io/roshanjagdesh13/) · [Interactive case studies](https://roshanjagdesh.vercel.app/#projects) · [View CV (PDF)](https://roshanjagdesh.vercel.app/Roshan_Jagdesh_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/roshan-jagdesh/) · [Email](mailto:roshanjagdesh13@gmail.com)
+
+[LeetCode](https://leetcode.com/u/Roshan_Jagdesh/) · [Codeforces](https://codeforces.com/profile/Roshan_Jagdesh)
 
 ## Selected projects
 
