@@ -30,16 +30,16 @@ Follow a synthetic transaction from ingestion to an alert and an investigation. 
 **Civic spending and citizen-reporting pilot for Peshawar** · Node.js, SQLite, Flutter
 
 Explore public spending figures linked to source documents, then try filing a report or reviewing a project measurement. The web dashboard and Flutter client share the same API. Casework is simulated; this is not an official government service.  
-[Run the pilot](https://github.com/roshanjagdesh13/paktransparent-app#start-locally) · [See the pilot audit](https://github.com/roshanjagdesh13/paktransparent-app/blob/main/PILOT.md)
+[Choose an edition](https://github.com/roshanjagdesh13/paktransparent-app#choose-an-edition) · [See the pilot audit](https://github.com/roshanjagdesh13/paktransparent-app/blob/main/PILOT.md)
 
 ## More projects
 
 | Project | What you can explore |
 | --- | --- |
-| [MAGIC Gamma Telescope Classifier](https://github.com/roshanjagdesh13/AI_LAB_Project) | A model comparison and Streamlit interface for classifying Cherenkov telescope events. [Case study](https://roshanjagdesh13.github.io/portfolio/project-ai-lab-magic.html) |
-| [FeedbackHub](https://github.com/roshanjagdesh13/FeedbackHub-SQL-Database-Project) | A PHP and MySQL application with separate feedback submission and administration workflows. [Case study](https://roshanjagdesh13.github.io/portfolio/project-feedbackhub.html) |
-| [FYP Management System](https://github.com/roshanjagdesh13/Fyp-management-system) | A Java Swing coursework project with project versioning, validation, and role-based actions. [Case study](https://roshanjagdesh13.github.io/portfolio/project-fyp-management-system.html) |
-| [3D Color Cube Puzzle](https://github.com/roshanjagdesh13/3d-cube-puzzle-webxr) | A spatial puzzle project exploring WebXR, interaction, and procedural audio. [Case study](https://roshanjagdesh13.github.io/portfolio/project-3d-cube-puzzle-webxr.html) |
+| [MAGIC Gamma Telescope Classifier](https://github.com/roshanjagdesh13/AI_LAB_Project) | A model comparison and Streamlit interface for classifying Cherenkov telescope events. [Case study](https://roshanjagdesh.vercel.app/project-ai-lab-magic.html) |
+| [FeedbackHub](https://github.com/roshanjagdesh13/FeedbackHub-SQL-Database-Project) | A PHP and MySQL application with separate feedback submission and administration workflows. [Setup and demo documentation](https://github.com/roshanjagdesh13/FeedbackHub-SQL-Database-Project#readme-ov-file) |
+| [FYP Management System](https://github.com/roshanjagdesh13/Fyp-management-system) | A Java Swing coursework project with project versioning, validation, and role-based actions. [Run and test](https://github.com/roshanjagdesh13/Fyp-management-system#run-and-test) |
+| [3D Color Cube Puzzle](https://github.com/roshanjagdesh13/3d-cube-puzzle-webxr) | Unity/C# prototype for color placement, pattern scoring and combos. Standalone and WebXR builds are not verified. [Case study](https://roshanjagdesh.vercel.app/project-3d-cube-puzzle-webxr.html) |
 
 ## Technologies I work with
 
